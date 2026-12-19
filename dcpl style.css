@@ -1,0 +1,429 @@
+
+/* ===========================
+   Google Font
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+    width:100%;
+    background:#0d6efd;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h2{
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd43b;
+}
+
+.login-btn{
+    border:2px solid #fff;
+    padding:8px 18px;
+    border-radius:30px;
+}
+
+.login-btn:hover{
+    background:#fff;
+    color:#0d6efd;
+}
+
+.menu-btn{
+    display:none;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* ===========================
+   Hero
+=========================== */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("photo/index.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#0d6efd;
+    color:#fff;
+    padding:14px 35px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0849b8;
+}
+
+/* ===========================
+   Search
+=========================== */
+
+.search{
+    padding:70px 8%;
+    text-align:center;
+}
+
+.search h2{
+    margin-bottom:25px;
+    font-size:34px;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.search-box input{
+    width:450px;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.search-box button{
+    padding:14px 25px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.search-box button:hover{
+    background:#0849b8;
+}
+
+/* ===========================
+   College Cards
+=========================== */
+
+.college{
+    padding:70px 8%;
+}
+
+.college h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:34px;
+}
+
+.college-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+
+.card button{
+    margin:15px;
+    padding:12px 22px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#0849b8;
+}
+
+/* ===========================
+   Services
+=========================== */
+
+.services{
+    padding:70px 8%;
+    background:#eef5ff;
+}
+
+.services h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:34px;
+}
+
+.service-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service{
+    background:#fff;
+    text-align:center;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.service i{
+    font-size:45px;
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.service h3{
+    margin-bottom:10px;
+}
+
+/* ===========================
+   Why Choose Us
+=========================== */
+
+.why{
+    padding:70px 8%;
+}
+
+.why h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:34px;
+}
+
+.why-box{
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.why-box div{
+    background:#fff;
+    width:220px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.why-box h3{
+    font-size:36px;
+    color:#0d6efd;
+}
+
+/* ===========================
+   Testimonial
+=========================== */
+
+.testimonial{
+    padding:70px 8%;
+    background:#eef5ff;
+    text-align:center;
+}
+
+.review{
+    max-width:700px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.review h4{
+    margin-top:15px;
+    color:#0d6efd;
+}
+
+/* ===========================
+   Contact
+=========================== */
+
+.contact{
+    padding:70px 8%;
+}
+
+.contact h2{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.contact form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contact textarea{
+    resize:none;
+    height:150px;
+}
+
+.contact button{
+    width:100%;
+    padding:14px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.contact button:hover{
+    background:#0849b8;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+    background:#0d6efd;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    nav ul{
+        position:absolute;
+        top:75px;
+        left:-100%;
+        width:100%;
+        background:#0d6efd;
+        flex-direction:column;
+        text-align:center;
+        transition:.4s;
+        padding:20px 0;
+    }
+
+    nav ul.active{
+        left:0;
+    }
+
+    nav ul li{
+        margin:15px 0;
+    }
+
+    .hero-content h1{
+        font-size:36px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .search-box input{
+        width:100%;
+    }
+
+    .why-box{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+.ftr {
+    text-align: center;
+    
+}

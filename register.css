@@ -1,0 +1,181 @@
+/* ==========================
+   REGISTER PAGE
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0d6efd,#4facfe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* ==========================
+   Register Container
+========================== */
+
+.register-container{
+    width:100%;
+    max-width:1100px;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+/* ==========================
+   Left Image
+========================== */
+
+.register-image{
+    flex:1;
+    background:#eef4ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.register-image img{
+    width:100%;
+    max-width:420px;
+}
+
+/* ==========================
+   Register Form
+========================== */
+
+.register-form{
+    flex:1;
+    padding:50px 40px;
+}
+
+.register-form h2{
+    color:#0d6efd;
+    font-size:34px;
+    margin-bottom:10px;
+}
+
+.register-form p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+/* ==========================
+   Input Box
+========================== */
+
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box i{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#0d6efd;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 14px 14px 45px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+.input-box input:focus{
+    border-color:#0d6efd;
+}
+
+/* ==========================
+   Button
+========================== */
+
+button{
+    width:100%;
+    padding:15px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#198754;
+}
+
+/* ==========================
+   Login Link
+========================== */
+
+.login-link{
+    margin-top:20px;
+    text-align:center;
+}
+
+.login-link a{
+    color:#0d6efd;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.login-link a:hover{
+    text-decoration:underline;
+}
+
+/* ==========================
+   Back Home
+========================== */
+
+.back-home{
+    display:inline-block;
+    margin-top:20px;
+    color:#0d6efd;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.back-home:hover{
+    color:#198754;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+.register-container{
+    flex-direction:column;
+}
+
+.register-image{
+    display:none;
+}
+
+.register-form{
+    padding:35px 25px;
+}
+
+.register-form h2{
+    font-size:28px;
+}
+
+}

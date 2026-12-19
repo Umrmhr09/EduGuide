@@ -1,0 +1,269 @@
+/* ===============================
+   Colleges Page
+==================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+    width:100%;
+    background:#0d6efd;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000; 
+}
+nav ul{
+    display:flex;
+    justify-content: space-between;
+}
+.menu1 {
+    display: flex;
+    align-items: center;
+}
+
+.menu1 #menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu1 #menu li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu1 #menu li a:hover {
+    color: #ffd43b;
+}
+
+/* Banner */
+.hero{
+    height:300px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("../images/college-banner.jpg") center/cover no-repeat;
+}
+
+.hero-content h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+/* Search Section */
+
+.search{
+    padding:60px 8%;
+    background:#f8f9fa;
+}
+
+.search h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0d6efd;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.search-box input{
+    width:420px;
+    max-width:100%;
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+}
+
+.search-box input:focus{
+    border-color:#0d6efd;
+}
+
+.search-box button{
+    padding:14px 30px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search-box button:hover{
+    background:#084298;
+}
+
+/* College Section */
+
+.college{
+    padding:70px 8%;
+}
+
+.college h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0d6efd;
+}
+
+/* Grid */
+
+.college-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+/* Card */
+
+.card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:18px 18px 8px;
+    color:#0d6efd;
+}
+
+.card p{
+    padding:5px 18px;
+    color:#555;
+    font-size:15px;
+}
+
+.card i{
+    color:#0d6efd;
+    margin-right:5px;
+}
+
+/* Button */
+
+.card button{
+    margin:20px 18px;
+    padding:12px 24px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#198754;
+}
+
+/* Rating */
+
+.rating{
+    color:#ffc107;
+    font-size:18px;
+}
+
+/* Pagination */
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    padding:40px 0 70px;
+}
+
+.pagination button{
+    width:45px;
+    height:45px;
+    border:none;
+    background:#0d6efd;
+    color:#fff;
+    border-radius:50%;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.pagination button:hover{
+    background:#198754;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:34px;
+}
+
+.search-box{
+    flex-direction:column;
+}
+
+.search-box input{
+    width:100%;
+}
+
+.college-container{
+    grid-template-columns:1fr;
+}
+
+.card img{
+    height:200px;
+}
+
+.pagination{
+    flex-wrap:wrap;
+}
+
+}
