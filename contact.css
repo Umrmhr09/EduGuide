@@ -276,3 +276,32 @@ footer{
 }
 
 }
+
+.menu-btn{
+    display:none;
+    width:40px;
+    height:40px;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:25px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+    .menu-btn{display:flex;}
+    nav ul#menu{
+        position:absolute;
+        top:100%;
+        left:-100%;
+        width:100%;
+        background:#0d6efd;
+        flex-direction:column;
+        align-items:center;
+        transition:.4s;
+        padding:20px 0;
+        z-index:1001;
+    }
+    nav ul#menu.active{left:0;}
+    nav ul#menu li{margin:10px 0;}
+}

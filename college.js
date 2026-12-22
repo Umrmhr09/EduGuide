@@ -160,3 +160,28 @@ window.addEventListener("scroll", () => {
     }
 
 });
+
+// ==========================
+// Mobile Menu
+// ==========================
+
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector("#menu");
+
+if (menuBtn && menu) {
+    menuBtn.setAttribute("role", "button");
+    menuBtn.setAttribute("aria-label", "Toggle navigation menu");
+    menuBtn.setAttribute("aria-expanded", "false");
+
+    menuBtn.addEventListener("click", () => {
+        const isOpen = menu.classList.toggle("active");
+        menuBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    menu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            menu.classList.remove("active");
+            menuBtn.setAttribute("aria-expanded", "false");
+        });
+    });
+}
